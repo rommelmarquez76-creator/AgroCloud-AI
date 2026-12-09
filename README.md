@@ -31,3 +31,8 @@ Ejecutar aplicación:
 ```bash
 streamlit run app.py
 ```
+## Aplicación publicada
+
+AgroCloud AI está disponible públicamente en Streamlit:
+
+https://agrocloud-ai-egswd4tcud6bzkbtvqpeuu.streamlit.app/
